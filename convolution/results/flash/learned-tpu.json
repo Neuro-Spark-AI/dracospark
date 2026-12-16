@@ -1,0 +1,1303 @@
+{
+  "device": "TPU v6 lite",
+  "jax": "0.9.2",
+  "checkpoint_vision_weights": true,
+  "cases": [
+    {
+      "op": "deepseek",
+      "rows": 1764,
+      "channels": 1024,
+      "seed": 872311,
+      "relative_l2": [
+        0.0
+      ],
+      "paired_us": [
+        {
+          "baseline": 140.295,
+          "aa": 135.51,
+          "candidate": 138.0175
+        },
+        {
+          "aa": 135.7025,
+          "candidate": 140.2125,
+          "baseline": 135.4975
+        },
+        {
+          "candidate": 135.05475,
+          "baseline": 135.0825,
+          "aa": 136.235
+        },
+        {
+          "aa": 137.765,
+          "candidate": 138.6525,
+          "baseline": 138.265
+        },
+        {
+          "candidate": 135.9275,
+          "baseline": 135.1775,
+          "aa": 135.3775
+        },
+        {
+          "baseline": 138.6475,
+          "aa": 136.5275,
+          "candidate": 139.0675
+        },
+        {
+          "baseline": 133.4825,
+          "aa": 134.25225,
+          "candidate": 137.385
+        },
+        {
+          "aa": 134.995,
+          "candidate": 148.135,
+          "baseline": 134.1
+        },
+        {
+          "candidate": 138.905,
+          "baseline": 133.5375,
+          "aa": 134.655
+        },
+        {
+          "aa": 135.06,
+          "candidate": 134.335,
+          "baseline": 138.57
+        },
+        {
+          "candidate": 132.18,
+          "baseline": 134.5875,
+          "aa": 132.61225
+        },
+        {
+          "baseline": 138.3475,
+          "aa": 134.4725,
+          "candidate": 135.2525
+        },
+        {
+          "aa": 134.5925,
+          "candidate": 137.545,
+          "baseline": 132.945
+        },
+        {
+          "candidate": 139.705,
+          "baseline": 133.325,
+          "aa": 132.3025
+        },
+        {
+          "baseline": 137.3075,
+          "aa": 134.165,
+          "candidate": 134.16
+        },
+        {
+          "candidate": 133.52475,
+          "aa": 135.6225,
+          "baseline": 133.195
+        },
+        {
+          "aa": 135.28,
+          "baseline": 134.1625,
+          "candidate": 133.915
+        },
+        {
+          "baseline": 137.01,
+          "candidate": 135.1725,
+          "aa": 134.595
+        }
+      ],
+      "median_us": {
+        "baseline": 135.13,
+        "candidate": 136.65625,
+        "aa": 135.0275
+      },
+      "saved": -0.2639141381432286,
+      "aa": 0.10683540016970805
+    },
+    {
+      "op": "deepseek",
+      "rows": 7056,
+      "channels": 1024,
+      "seed": 872311,
+      "relative_l2": [
+        0.0
+      ],
+      "paired_us": [
+        {
+          "baseline": 147.4475,
+          "aa": 145.60975,
+          "candidate": 145.8275
+        },
+        {
+          "aa": 146.36,
+          "candidate": 146.015,
+          "baseline": 145.6825
+        },
+        {
+          "candidate": 146.7675,
+          "baseline": 142.81,
+          "aa": 141.5275
+        },
+        {
+          "aa": 137.1375,
+          "candidate": 149.1275,
+          "baseline": 143.9
+        },
+        {
+          "candidate": 147.1275,
+          "baseline": 141.965,
+          "aa": 145.07475
+        },
+        {
+          "baseline": 161.15,
+          "aa": 153.2675,
+          "candidate": 147.82
+        },
+        {
+          "baseline": 144.5325,
+          "aa": 142.4575,
+          "candidate": 148.2175
+        },
+        {
+          "aa": 141.68,
+          "candidate": 149.94,
+          "baseline": 144.535
+        },
+        {
+          "candidate": 148.49,
+          "baseline": 145.36975,
+          "aa": 141.0525
+        },
+        {
+          "aa": 143.92,
+          "candidate": 145.1175,
+          "baseline": 142.97
+        },
+        {
+          "candidate": 148.6075,
+          "baseline": 145.4325,
+          "aa": 142.195
+        },
+        {
+          "baseline": 143.1625,
+          "aa": 143.6475,
+          "candidate": 151.115
+        },
+        {
+          "aa": 144.605,
+          "candidate": 146.745,
+          "baseline": 142.84225
+        },
+        {
+          "candidate": 146.0175,
+          "baseline": 157.665,
+          "aa": 169.8125
+        },
+        {
+          "baseline": 155.8075,
+          "aa": 163.18,
+          "candidate": 170.02
+        },
+        {
+          "candidate": 168.8325,
+          "aa": 145.1575,
+          "baseline": 144.745
+        },
+        {
+          "aa": 142.395,
+          "baseline": 141.35725,
+          "candidate": 148.0025
+        },
+        {
+          "baseline": 147.4375,
+          "candidate": 171.9575,
+          "aa": 163.3775
+        }
+      ],
+      "median_us": {
+        "baseline": 144.64,
+        "candidate": 148.11,
+        "aa": 144.2625
+      },
+      "saved": -2.7516871585774427,
+      "aa": -0.31187990192709236
+    },
+    {
+      "op": "merge",
+      "rows": 144,
+      "channels": 4096,
+      "seed": 872311,
+      "relative_l2": [
+        0.0
+      ],
+      "paired_us": [
+        {
+          "baseline": 136.895,
+          "aa": 135.3875,
+          "candidate": 139.33475
+        },
+        {
+          "aa": 142.3425,
+          "candidate": 139.17,
+          "baseline": 143.6725
+        },
+        {
+          "candidate": 142.3925,
+          "baseline": 140.54,
+          "aa": 137.77
+        },
+        {
+          "aa": 135.33,
+          "candidate": 143.135,
+          "baseline": 138.3525
+        },
+        {
+          "candidate": 139.6875,
+          "baseline": 139.195,
+          "aa": 136.05225
+        },
+        {
+          "baseline": 135.2025,
+          "aa": 135.25,
+          "candidate": 144.0875
+        },
+        {
+          "baseline": 139.04,
+          "aa": 132.4025,
+          "candidate": 139.53
+        },
+        {
+          "aa": 140.3125,
+          "candidate": 141.82,
+          "baseline": 139.66
+        },
+        {
+          "candidate": 140.58,
+          "baseline": 139.5775,
+          "aa": 136.76
+        },
+        {
+          "aa": 134.58,
+          "candidate": 138.33725,
+          "baseline": 136.905
+        },
+        {
+          "candidate": 142.87,
+          "baseline": 137.795,
+          "aa": 133.5625
+        },
+        {
+          "baseline": 131.9075,
+          "aa": 142.4825,
+          "candidate": 141.965
+        },
+        {
+          "aa": 140.465,
+          "candidate": 138.91,
+          "baseline": 137.5875
+        },
+        {
+          "candidate": 139.645,
+          "baseline": 137.60975,
+          "aa": 133.86
+        },
+        {
+          "baseline": 132.17,
+          "aa": 135.54,
+          "candidate": 142.8275
+        },
+        {
+          "candidate": 135.035,
+          "aa": 139.6975,
+          "baseline": 132.4325
+        },
+        {
+          "aa": 135.63,
+          "baseline": 132.6225,
+          "candidate": 139.715
+        },
+        {
+          "baseline": 138.1125,
+          "candidate": 144.405,
+          "aa": 138.5125
+        }
+      ],
+      "median_us": {
+        "baseline": 137.702375,
+        "candidate": 140.1475,
+        "aa": 135.84112499999998
+      },
+      "saved": -1.6644092716766146,
+      "aa": 1.0134627144990471
+    },
+    {
+      "op": "merge",
+      "rows": 576,
+      "channels": 4096,
+      "seed": 872311,
+      "relative_l2": [
+        0.0
+      ],
+      "paired_us": [
+        {
+          "baseline": 160.7,
+          "aa": 159.58725,
+          "candidate": 164.71
+        },
+        {
+          "aa": 166.1275,
+          "candidate": 166.2025,
+          "baseline": 166.6025
+        },
+        {
+          "candidate": 168.96,
+          "baseline": 165.1,
+          "aa": 160.52
+        },
+        {
+          "aa": 161.1675,
+          "candidate": 165.7225,
+          "baseline": 165.5375
+        },
+        {
+          "candidate": 165.94975,
+          "baseline": 163.065,
+          "aa": 161.055
+        },
+        {
+          "baseline": 157.6625,
+          "aa": 156.8425,
+          "candidate": 166.595
+        },
+        {
+          "baseline": 165.1925,
+          "aa": 158.08,
+          "candidate": 165.52
+        },
+        {
+          "aa": 165.1025,
+          "candidate": 164.305,
+          "baseline": 166.27225
+        },
+        {
+          "candidate": 164.9025,
+          "baseline": 165.015,
+          "aa": 161.59
+        },
+        {
+          "aa": 157.175,
+          "candidate": 164.85,
+          "baseline": 162.6375
+        },
+        {
+          "candidate": 163.7575,
+          "baseline": 165.4275,
+          "aa": 159.3075
+        },
+        {
+          "baseline": 156.685,
+          "aa": 159.69475,
+          "candidate": 167.2625
+        },
+        {
+          "aa": 162.64,
+          "candidate": 167.43,
+          "baseline": 166.215
+        },
+        {
+          "candidate": 161.13,
+          "baseline": 167.7175,
+          "aa": 166.7825
+        },
+        {
+          "baseline": 162.06,
+          "aa": 158.61,
+          "candidate": 164.64225
+        },
+        {
+          "candidate": 160.515,
+          "aa": 164.4725,
+          "baseline": 160.2125
+        },
+        {
+          "aa": 158.1375,
+          "baseline": 160.6625,
+          "candidate": 163.165
+        },
+        {
+          "baseline": 167.0925,
+          "candidate": 169.8225,
+          "aa": 163.6
+        }
+      ],
+      "median_us": {
+        "baseline": 165.0575,
+        "candidate": 165.21125,
+        "aa": 160.78750000000002
+      },
+      "saved": -1.045684161467475,
+      "aa": 1.823593204439078
+    },
+    {
+      "op": "patch",
+      "rows": 576,
+      "channels": 1024,
+      "seed": 872311,
+      "relative_l2": [
+        2.345565917494241e-05
+      ],
+      "paired_us": [
+        {
+          "baseline": 134.6475,
+          "aa": 139.8425,
+          "candidate": 132.5775
+        },
+        {
+          "aa": 136.4775,
+          "candidate": 135.115,
+          "baseline": 137.0725
+        },
+        {
+          "candidate": 138.455,
+          "baseline": 136.345,
+          "aa": 137.9425
+        },
+        {
+          "aa": 133.08225,
+          "candidate": 138.3975,
+          "baseline": 135.1625
+        },
+        {
+          "candidate": 136.7075,
+          "baseline": 137.7475,
+          "aa": 139.8075
+        },
+        {
+          "baseline": 134.41,
+          "aa": 133.5675,
+          "candidate": 143.675
+        },
+        {
+          "baseline": 136.995,
+          "aa": 138.94,
+          "candidate": 134.81
+        },
+        {
+          "aa": 140.3475,
+          "candidate": 131.18225,
+          "baseline": 137.715
+        },
+        {
+          "candidate": 136.025,
+          "baseline": 135.06,
+          "aa": 131.6175
+        },
+        {
+          "aa": 134.9475,
+          "candidate": 133.1525,
+          "baseline": 136.375
+        },
+        {
+          "candidate": 136.04,
+          "baseline": 135.15,
+          "aa": 135.145
+        },
+        {
+          "baseline": 133.7975,
+          "aa": 137.41,
+          "candidate": 132.12
+        },
+        {
+          "aa": 137.07725,
+          "candidate": 133.5875,
+          "baseline": 135.0525
+        },
+        {
+          "candidate": 135.7825,
+          "baseline": 135.4225,
+          "aa": 133.735
+        },
+        {
+          "baseline": 131.7,
+          "aa": 137.1475,
+          "candidate": 133.105
+        },
+        {
+          "candidate": 132.03,
+          "aa": 132.8,
+          "baseline": 136.2525
+        },
+        {
+          "aa": 133.45,
+          "baseline": 138.48225,
+          "candidate": 135.395
+        },
+        {
+          "baseline": 133.255,
+          "candidate": 134.9175,
+          "aa": 135.3525
+        }
+      ],
+      "median_us": {
+        "baseline": 135.29250000000002,
+        "candidate": 135.01625,
+        "aa": 135.915
+      },
+      "saved": 0.9198839804055836,
+      "aa": -0.5839802669196259
+    },
+    {
+      "op": "patch",
+      "rows": 2304,
+      "channels": 1024,
+      "seed": 872311,
+      "relative_l2": [
+        1.9521536160027608e-05
+      ],
+      "paired_us": [
+        {
+          "baseline": 158.4925,
+          "aa": 159.815,
+          "candidate": 146.3975
+        },
+        {
+          "aa": 160.2225,
+          "candidate": 147.005,
+          "baseline": 161.4
+        },
+        {
+          "candidate": 147.56,
+          "baseline": 157.60475,
+          "aa": 159.51
+        },
+        {
+          "aa": 156.28,
+          "candidate": 147.4225,
+          "baseline": 159.5425
+        },
+        {
+          "candidate": 145.535,
+          "baseline": 161.2125,
+          "aa": 157.8225
+        },
+        {
+          "baseline": 156.8325,
+          "aa": 160.9875,
+          "candidate": 149.46
+        },
+        {
+          "baseline": 164.6525,
+          "aa": 161.79225,
+          "candidate": 143.6925
+        },
+        {
+          "aa": 166.06,
+          "candidate": 146.4175,
+          "baseline": 156.75
+        },
+        {
+          "candidate": 149.0825,
+          "baseline": 158.0125,
+          "aa": 156.87
+        },
+        {
+          "aa": 159.57,
+          "candidate": 147.4775,
+          "baseline": 157.6575
+        },
+        {
+          "candidate": 147.7425,
+          "baseline": 156.04975,
+          "aa": 153.5225
+        },
+        {
+          "baseline": 156.8,
+          "aa": 157.3275,
+          "candidate": 144.4775
+        },
+        {
+          "aa": 155.4525,
+          "candidate": 151.5,
+          "baseline": 157.875
+        },
+        {
+          "candidate": 145.355,
+          "baseline": 160.6725,
+          "aa": 153.9875
+        },
+        {
+          "baseline": 155.82975,
+          "aa": 157.005,
+          "candidate": 145.3425
+        },
+        {
+          "candidate": 146.78,
+          "aa": 163.8375,
+          "baseline": 157.2775
+        },
+        {
+          "aa": 159.035,
+          "baseline": 155.9425,
+          "candidate": 146.515
+        },
+        {
+          "baseline": 159.5875,
+          "candidate": 145.0275,
+          "aa": 158.16
+        }
+      ],
+      "median_us": {
+        "baseline": 157.76625,
+        "candidate": 146.64749999999998,
+        "aa": 158.5975
+      },
+      "saved": 6.702224640727389,
+      "aa": 0.1933141233215918
+    },
+    {
+      "op": "deepseek",
+      "rows": 1764,
+      "channels": 1024,
+      "seed": 872329,
+      "relative_l2": [
+        0.0
+      ],
+      "paired_us": [
+        {
+          "baseline": 136.8825,
+          "candidate": 133.4125,
+          "aa": 133.0575
+        },
+        {
+          "candidate": 133.2075,
+          "aa": 136.55,
+          "baseline": 133.9425
+        },
+        {
+          "aa": 136.8975,
+          "baseline": 131.67475,
+          "candidate": 138.135
+        },
+        {
+          "baseline": 135.3375,
+          "candidate": 133.8725,
+          "aa": 133.4225
+        },
+        {
+          "candidate": 134.0675,
+          "aa": 135.4275,
+          "baseline": 131.6575
+        },
+        {
+          "aa": 131.7625,
+          "baseline": 130.1975,
+          "candidate": 136.48
+        },
+        {
+          "candidate": 132.335,
+          "baseline": 133.2975,
+          "aa": 130.67975
+        },
+        {
+          "baseline": 134.7575,
+          "aa": 130.545,
+          "candidate": 132.8425
+        },
+        {
+          "aa": 134.715,
+          "candidate": 133.97,
+          "baseline": 132.1425
+        },
+        {
+          "baseline": 132.6375,
+          "aa": 137.08,
+          "candidate": 128.725
+        },
+        {
+          "aa": 132.2075,
+          "candidate": 129.6825,
+          "baseline": 134.9525
+        },
+        {
+          "candidate": 131.98225,
+          "baseline": 133.52,
+          "aa": 131.515
+        },
+        {
+          "baseline": 136.3575,
+          "aa": 131.735,
+          "candidate": 133.0025
+        },
+        {
+          "aa": 135.215,
+          "candidate": 132.9625,
+          "baseline": 130.895
+        },
+        {
+          "candidate": 133.06,
+          "baseline": 135.0325,
+          "aa": 132.13
+        },
+        {
+          "baseline": 131.4175,
+          "candidate": 130.1875,
+          "aa": 136.55975
+        },
+        {
+          "candidate": 134.55,
+          "aa": 133.285,
+          "baseline": 129.89
+        },
+        {
+          "aa": 136.6475,
+          "baseline": 130.4375,
+          "candidate": 133.1025
+        }
+      ],
+      "median_us": {
+        "baseline": 132.9675,
+        "candidate": 133.08125,
+        "aa": 133.35375
+      },
+      "saved": 0.8290087323781392,
+      "aa": -1.5743754406935873
+    },
+    {
+      "op": "deepseek",
+      "rows": 7056,
+      "channels": 1024,
+      "seed": 872329,
+      "relative_l2": [
+        0.0
+      ],
+      "paired_us": [
+        {
+          "baseline": 142.8925,
+          "candidate": 147.6125,
+          "aa": 142.605
+        },
+        {
+          "candidate": 146.845,
+          "aa": 143.4125,
+          "baseline": 138.5925
+        },
+        {
+          "aa": 141.495,
+          "baseline": 142.025,
+          "candidate": 147.4625
+        },
+        {
+          "baseline": 143.025,
+          "candidate": 145.235,
+          "aa": 147.2675
+        },
+        {
+          "candidate": 144.85225,
+          "aa": 142.67,
+          "baseline": 142.6775
+        },
+        {
+          "aa": 140.6,
+          "baseline": 146.06,
+          "candidate": 144.5825
+        },
+        {
+          "candidate": 149.2325,
+          "baseline": 141.0525,
+          "aa": 140.5025
+        },
+        {
+          "baseline": 142.7525,
+          "aa": 140.36,
+          "candidate": 146.385
+        },
+        {
+          "aa": 140.67,
+          "candidate": 145.95975,
+          "baseline": 141.4575
+        },
+        {
+          "baseline": 139.825,
+          "aa": 142.6175,
+          "candidate": 144.8075
+        },
+        {
+          "aa": 142.195,
+          "candidate": 144.0075,
+          "baseline": 147.755
+        },
+        {
+          "candidate": 149.1625,
+          "baseline": 142.71,
+          "aa": 140.8175
+        },
+        {
+          "baseline": 139.89,
+          "aa": 141.85725,
+          "candidate": 145.32
+        },
+        {
+          "aa": 141.83,
+          "candidate": 144.0925,
+          "baseline": 141.9725
+        },
+        {
+          "candidate": 143.61,
+          "baseline": 139.7375,
+          "aa": 140.4775
+        },
+        {
+          "baseline": 140.5125,
+          "candidate": 148.3325,
+          "aa": 142.7625
+        },
+        {
+          "candidate": 144.7375,
+          "aa": 143.50475,
+          "baseline": 139.4725
+        },
+        {
+          "aa": 140.6425,
+          "baseline": 136.7725,
+          "candidate": 149.3425
+        }
+      ],
+      "median_us": {
+        "baseline": 141.715,
+        "candidate": 145.63987500000002,
+        "aa": 141.843625
+      },
+      "saved": -3.4332826311345266,
+      "aa": 0.052814080507906924
+    },
+    {
+      "op": "merge",
+      "rows": 144,
+      "channels": 4096,
+      "seed": 872329,
+      "relative_l2": [
+        0.0
+      ],
+      "paired_us": [
+        {
+          "baseline": 134.83,
+          "candidate": 146.93975,
+          "aa": 139.695
+        },
+        {
+          "candidate": 143.045,
+          "aa": 138.925,
+          "baseline": 135.9475
+        },
+        {
+          "aa": 133.345,
+          "baseline": 138.47,
+          "candidate": 140.1575
+        },
+        {
+          "baseline": 144.615,
+          "candidate": 143.3725,
+          "aa": 139.3325
+        },
+        {
+          "candidate": 143.555,
+          "aa": 137.52975,
+          "baseline": 132.4775
+        },
+        {
+          "aa": 132.36,
+          "baseline": 137.2175,
+          "candidate": 137.2075
+        },
+        {
+          "candidate": 135.7625,
+          "baseline": 139.905,
+          "aa": 133.295
+        },
+        {
+          "baseline": 136.52,
+          "aa": 130.9175,
+          "candidate": 143.055
+        },
+        {
+          "aa": 137.1675,
+          "candidate": 138.9875,
+          "baseline": 138.9925
+        },
+        {
+          "baseline": 135.72975,
+          "aa": 130.85,
+          "candidate": 139.48
+        },
+        {
+          "aa": 139.1925,
+          "candidate": 139.1,
+          "baseline": 141.4
+        },
+        {
+          "candidate": 137.0825,
+          "baseline": 138.4375,
+          "aa": 132.5925
+        },
+        {
+          "baseline": 136.0575,
+          "aa": 131.88,
+          "candidate": 141.7425
+        },
+        {
+          "aa": 139.7575,
+          "candidate": 139.63225,
+          "baseline": 141.67
+        },
+        {
+          "candidate": 138.4275,
+          "baseline": 142.185,
+          "aa": 131.0425
+        },
+        {
+          "baseline": 137.9925,
+          "candidate": 139.2025,
+          "aa": 146.2375
+        },
+        {
+          "candidate": 140.7225,
+          "aa": 137.5975,
+          "baseline": 133.405
+        },
+        {
+          "aa": 131.305,
+          "baseline": 134.89725,
+          "candidate": 141.6325
+        }
+      ],
+      "median_us": {
+        "baseline": 137.60500000000002,
+        "candidate": 139.894875,
+        "aa": 135.25625
+      },
+      "saved": -1.0477673874907167,
+      "aa": 2.866672880596932
+    },
+    {
+      "op": "merge",
+      "rows": 576,
+      "channels": 4096,
+      "seed": 872329,
+      "relative_l2": [
+        0.0
+      ],
+      "paired_us": [
+        {
+          "baseline": 163.385,
+          "candidate": 168.735,
+          "aa": 163.5275
+        },
+        {
+          "candidate": 169.2525,
+          "aa": 168.295,
+          "baseline": 157.25225
+        },
+        {
+          "aa": 159.035,
+          "baseline": 160.97,
+          "candidate": 164.92
+        },
+        {
+          "baseline": 164.2875,
+          "candidate": 164.105,
+          "aa": 166.6275
+        },
+        {
+          "candidate": 167.115,
+          "aa": 162.4675,
+          "baseline": 157.23
+        },
+        {
+          "aa": 161.79,
+          "baseline": 157.06225,
+          "candidate": 164.68
+        },
+        {
+          "candidate": 159.16,
+          "baseline": 162.9825,
+          "aa": 159.9875
+        },
+        {
+          "baseline": 159.635,
+          "aa": 156.825,
+          "candidate": 165.105
+        },
+        {
+          "aa": 166.4625,
+          "candidate": 163.8575,
+          "baseline": 167.7325
+        },
+        {
+          "baseline": 156.145,
+          "aa": 157.10475,
+          "candidate": 163.9725
+        },
+        {
+          "aa": 164.43,
+          "candidate": 162.0125,
+          "baseline": 166.76
+        },
+        {
+          "candidate": 166.3325,
+          "baseline": 164.67,
+          "aa": 160.0375
+        },
+        {
+          "baseline": 154.665,
+          "aa": 157.92,
+          "candidate": 165.81475
+        },
+        {
+          "aa": 162.28,
+          "candidate": 162.4575,
+          "baseline": 163.6075
+        },
+        {
+          "candidate": 165.6425,
+          "baseline": 163.4,
+          "aa": 161.265
+        },
+        {
+          "baseline": 155.8,
+          "candidate": 166.9525,
+          "aa": 168.185
+        },
+        {
+          "candidate": 163.7125,
+          "aa": 165.95725,
+          "baseline": 156.685
+        },
+        {
+          "aa": 157.4225,
+          "baseline": 156.935,
+          "candidate": 165.9575
+        }
+      ],
+      "median_us": {
+        "baseline": 160.3025,
+        "candidate": 165.0125,
+        "aa": 162.035
+      },
+      "saved": -3.3505206282971156,
+      "aa": -0.19892773555350018
+    },
+    {
+      "op": "patch",
+      "rows": 576,
+      "channels": 1024,
+      "seed": 872329,
+      "relative_l2": [
+        1.9169536244589835e-05
+      ],
+      "paired_us": [
+        {
+          "baseline": 141.5725,
+          "candidate": 132.16,
+          "aa": 135.31
+        },
+        {
+          "candidate": 137.41725,
+          "aa": 134.26,
+          "baseline": 139.2875
+        },
+        {
+          "aa": 133.8875,
+          "baseline": 135.125,
+          "candidate": 133.235
+        },
+        {
+          "baseline": 137.5825,
+          "candidate": 132.11,
+          "aa": 139.8525
+        },
+        {
+          "candidate": 136.39,
+          "aa": 133.8175,
+          "baseline": 136.915
+        },
+        {
+          "aa": 136.5175,
+          "baseline": 134.68,
+          "candidate": 131.42975
+        },
+        {
+          "candidate": 135.4525,
+          "baseline": 133.9475,
+          "aa": 138.7925
+        },
+        {
+          "baseline": 131.7125,
+          "aa": 134.865,
+          "candidate": 135.58
+        },
+        {
+          "aa": 135.675,
+          "candidate": 131.3025,
+          "baseline": 136.1
+        },
+        {
+          "baseline": 134.9175,
+          "aa": 132.1275,
+          "candidate": 134.1525
+        },
+        {
+          "aa": 135.21975,
+          "candidate": 136.7525,
+          "baseline": 133.13
+        },
+        {
+          "candidate": 136.335,
+          "baseline": 132.7375,
+          "aa": 136.4725
+        },
+        {
+          "baseline": 136.665,
+          "aa": 134.71,
+          "candidate": 134.6225
+        },
+        {
+          "aa": 134.165,
+          "candidate": 135.23,
+          "baseline": 131.8275
+        },
+        {
+          "candidate": 135.95475,
+          "baseline": 135.9325,
+          "aa": 134.375
+        },
+        {
+          "baseline": 133.5025,
+          "candidate": 132.755,
+          "aa": 131.715
+        },
+        {
+          "candidate": 133.335,
+          "aa": 135.175,
+          "baseline": 133.3025
+        },
+        {
+          "aa": 138.1825,
+          "baseline": 134.67,
+          "candidate": 135.785
+        }
+      ],
+      "median_us": {
+        "baseline": 134.79874999999998,
+        "candidate": 134.92624999999998,
+        "aa": 135.02
+      },
+      "saved": 0.4716820969249691,
+      "aa": -0.526037362462789
+    },
+    {
+      "op": "patch",
+      "rows": 2304,
+      "channels": 1024,
+      "seed": 872329,
+      "relative_l2": [
+        1.4778087461309042e-05
+      ],
+      "paired_us": [
+        {
+          "baseline": 158.0625,
+          "candidate": 151.0,
+          "aa": 164.1675
+        },
+        {
+          "candidate": 147.29975,
+          "aa": 161.265,
+          "baseline": 159.86
+        },
+        {
+          "aa": 157.905,
+          "baseline": 160.5275,
+          "candidate": 146.8325
+        },
+        {
+          "baseline": 160.8075,
+          "candidate": 150.2925,
+          "aa": 157.6825
+        },
+        {
+          "candidate": 146.9925,
+          "aa": 160.825,
+          "baseline": 156.98725
+        },
+        {
+          "aa": 155.7725,
+          "baseline": 157.045,
+          "candidate": 147.19
+        },
+        {
+          "candidate": 147.7475,
+          "baseline": 157.205,
+          "aa": 159.5975
+        },
+        {
+          "baseline": 157.89,
+          "aa": 161.1225,
+          "candidate": 151.2825
+        },
+        {
+          "aa": 158.625,
+          "candidate": 148.23725,
+          "baseline": 158.4525
+        },
+        {
+          "baseline": 156.3975,
+          "aa": 157.885,
+          "candidate": 145.655
+        },
+        {
+          "aa": 158.93,
+          "candidate": 150.415,
+          "baseline": 157.7025
+        },
+        {
+          "candidate": 146.31,
+          "baseline": 159.23,
+          "aa": 157.3025
+        },
+        {
+          "baseline": 159.51,
+          "aa": 156.25475,
+          "candidate": 146.6775
+        },
+        {
+          "aa": 161.195,
+          "candidate": 143.9,
+          "baseline": 158.05
+        },
+        {
+          "candidate": 145.605,
+          "baseline": 158.4725,
+          "aa": 158.935
+        },
+        {
+          "baseline": 155.8725,
+          "candidate": 151.985,
+          "aa": 157.3475
+        },
+        {
+          "candidate": 146.8725,
+          "aa": 163.26975,
+          "baseline": 152.9125
+        },
+        {
+          "aa": 155.595,
+          "baseline": 156.44,
+          "candidate": 145.395
+        }
+      ],
+      "median_us": {
+        "baseline": 157.97,
+        "candidate": 147.09125,
+        "aa": 158.7775
+      },
+      "saved": 6.492879416380815,
+      "aa": -0.8286291787554467
+    }
+  ]
+}

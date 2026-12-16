@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neurospark-convolution"
+version = "0.1.0.dev0"
+description = "Heterogeneous inference convolution operators and hardware comparisons"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+dependencies = ["torch"]
+
+[project.entry-points."aiter.plugins"]
+neuro-conv = "neuro_conv.aiter_provider:Provider"
+
+[project.optional-dependencies]
+tpu = ["jax>=0.9"]
+nvidia = ["cudnn-frontend>=1.24"]
+
+[tool.setuptools.packages.find]
+include = ["neuro_conv*"]
+
+[tool.ruff]
+extend-exclude = ["archives"]
+
+[tool.ruff.lint.per-file-ignores]
+# Each timed arm is a zero-argument closure over identical resident operands.
+"benchmarks/nvidia_flash.py" = ["E731"]
+"benchmarks/torchtpu_vision.py" = ["E731"]
+"benchmarks/sglang_vision.py" = ["E731"]
