@@ -1,4 +1,8 @@
-"""Pair a pretrained SGLang vision encoder with its native and experimental projection."""
+"""Pair a pretrained SGLang vision encoder with its native and experimental projection.
+
+The engine must carry the integration patches, which this package does not include. The
+script exits on an unpatched engine.
+"""
 
 import argparse
 import inspect
@@ -11,6 +15,8 @@ from types import SimpleNamespace
 
 import torch
 from safetensors.torch import load_file
+
+from benchmarks.patched_engine import require_patched
 
 
 def build_deepseek(config, weights):
@@ -32,8 +38,7 @@ def build_deepseek(config, weights):
         for k, v in weights.items()
     }
     tower.load_state_dict(state, strict=True)
-    trial = engine._neurospark_project
-    assert trial is not None
+    trial = require_patched("ds")
 
     def prepare(grid):
         x = torch.randn(grid * grid, 3, 14, 14, device="cuda", dtype=torch.bfloat16)
@@ -67,7 +72,8 @@ def build_glm(config, weights):
             state[key.replace(".gate_proj.", ".gate_up_proj.")] = torch.cat((gate, up))
     tower.load_state_dict(state, strict=True)
     module = tower.downsample
-    assert type(module).__name__ == "_SingleWindowMerge"
+    if type(module) is not require_patched("glm"):
+        raise SystemExit("The patched vision merge is present but not enabled.")
     trial = module.forward
     native = torch.nn.Conv2d.forward.__get__(module)
 

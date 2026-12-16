@@ -1,4 +1,7 @@
-"""Replay the recipe's vision modules after applying the opt-in integration patches."""
+"""Replay the vision modules of an SGLang tree that carries the integration patches.
+
+This package does not include the patches. The script exits on an unpatched engine.
+"""
 
 import argparse
 import json
@@ -11,6 +14,7 @@ import torch
 
 from benchmarks.checkpoint import torch_weights
 from benchmarks.nvidia_flash import graph, sample
+from benchmarks.patched_engine import require_patched
 
 
 def compare(model, rows, seed, weights, inference_parameters):
@@ -18,8 +22,7 @@ def compare(model, rows, seed, weights, inference_parameters):
     op = "merge" if model == "glm" else "deepseek"
     w, b = torch_weights(weights, op, "cuda")
     if model == "glm":
-        from sglang.srt.models.glm5_next import _SingleWindowMerge
-
+        _SingleWindowMerge = require_patched("glm")
         with torch.inference_mode(inference_parameters):
             module = _SingleWindowMerge(
                 1024, 4096, 2, stride=2, dtype=w.dtype, device=w.device
@@ -93,6 +96,7 @@ if __name__ == "__main__":
     p.add_argument("--weights", type=Path, required=True)
     p.add_argument("--out", type=Path, required=True)
     a = p.parse_args()
+    require_patched(a.model)
     assert torch.cuda.get_device_capability() == (10, 3)
     result = dict(
         torch=torch.__version__, product=torch.cuda.get_device_name(), cases=[]

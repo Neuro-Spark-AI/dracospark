@@ -51,16 +51,16 @@ explains which comparisons have only summary data.
 
 ## Operator status on measured signatures
 
-“Recommended” identifies the named operator choice. “Opt-in” identifies a measured alternative with limited scope. “Experimental” covers replay-only candidates, and “rejected” identifies a candidate that lost on timing or quality. Request outcomes have their own [results](docs/benchmarks.md#what-reached-the-request).
+“Recommended” identifies the named operator choice. “Opt-in” identifies a measured alternative with limited scope. “Experimental” covers replay-only candidates, and “rejected” identifies a candidate that lost on timing or quality. “Historical” marks a route measured in a modified engine whose patch is not part of this package. Request outcomes have their own [results](docs/benchmarks.md#what-reached-the-request).
 
 | Operator | MI300X | MI350X | B300 | TPU v6e |
 |---|---|---|---|---|
 | H3 output convolution or sharded block | Opt-in layout rewrite | Opt-in layout rewrite | Recommended native cuDNN | Recommended native block |
-| Pika causal convolution | Opt-in routed BF16 caller | Opt-in routed BF16 caller | Opt-in tuned cuDNN plan | Opt-in 14-site FP32 keyframe route |
+| Pika causal convolution | Opt-in routed BF16 caller | Opt-in routed BF16 caller | Opt-in tuned cuDNN plan | Historical 14-site FP32 keyframe route, engine patch not included |
 | GLM-5.4 patch / merge | Opt-in 576-row patch, recommended prepared merge | Opt-in captured patch, recommended prepared merge at 144/576 rows | Recommended prepared linear | Experimental shared patch, recommended XLA merge |
 | Kimi QKV prefill | Experimental source replay | Opt-in AITER | Opt-in SM103 kernel | Experimental explicit taps |
-| GLM-5.3 Flash KDA prefill | Experimental source replay | Opt-in measured shapes | Opt-in SGLang hook | Experimental long prefill |
-| GLM-5.3 Flash vision patch / merge | Experimental prepared projection | Experimental merge | Recommended existing patch, opt-in corrected merge | Experimental large patch, recommended native merge |
+| GLM-5.3 Flash KDA prefill | Experimental source replay | Opt-in measured shapes | Opt-in kernel, engine hook not included | Experimental long prefill |
+| GLM-5.3 Flash vision patch / merge | Experimental prepared projection | Experimental merge | Recommended existing patch, historical corrected merge, engine patch not included | Experimental large patch, recommended native merge |
 | DeepSeek Flash padded projection | Rejected | Rejected | Rejected at encoder gate | Rejected |
 
 The [technical article](docs/heterogeneous-convolution.md) follows the choices from individual operators to complete requests.

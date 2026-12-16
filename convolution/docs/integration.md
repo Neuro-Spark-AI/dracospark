@@ -27,6 +27,8 @@ The SGLang KDA, GLM and DeepSeek module comparisons and the TorchTPU Pika
 keyframe experiment used modified engines. Their patches are outside this
 distribution. Treat the engine measurements as historical. The standalone
 operators do not register SGLang hooks or change model dispatch.
+`benchmarks.sglang_vision` and `benchmarks.vision_encoder` replay those
+patched modules and exit when the engine is not patched.
 
 [KDA checkpoint replay](../results/flash/nvidia-kda-weights.json) · [Corrected GLM module replay](../results/flash/module-glm-corrected.json)
 
