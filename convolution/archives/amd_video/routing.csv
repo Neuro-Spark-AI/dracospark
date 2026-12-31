@@ -1,0 +1,19 @@
+device,workload,selected,original_ms,routed_ms,latency_reduction_pct,new_win
+MI300X,pilot_full,Original,4.981,5.001,-0.8 to -0.0,False
+MI300X,pilot_large,R1.1,1.771,1.622,8.2 to 8.6,True
+MI300X,pilot_medium,Original,0.580,0.578,0.2 to 0.4,False
+MI300X,pilot_short,R1.0,0.359,0.274,23.7 to 23.8,True
+MI300X,pilot_frame,R1.1,0.361,0.165,53.8 to 54.9,True
+MI300X,pika_mid,Latest,0.323,0.187,41.5 to 42.5,True
+MI300X,pika_medium,Latest,0.796,0.629,20.5 to 21.5,True
+MI300X,pika_enc128,Latest,1.562,0.638,58.8 to 59.6,True
+MI300X,pika_enc256,Latest,1.011,0.731,27.6 to 27.9,True
+MI350X,pilot_full,Original,3.103,3.100,-0.2 to 0.4,False
+MI350X,pilot_large,R1.1,0.989,0.926,6.3 to 6.5,True
+MI350X,pilot_medium,Original,0.333,0.333,-0.3 to -0.0,False
+MI350X,pilot_short,Latest,0.274,0.135,50.2 to 50.9,True
+MI350X,pilot_frame,R2.1,0.108,0.083,22.6 to 23.3,True
+MI350X,pika_mid,Latest,0.307,0.091,70.3 to 70.5,True
+MI350X,pika_medium,R2.0,0.512,0.363,29.0 to 29.1,True
+MI350X,pika_enc128,Latest,0.926,0.362,60.7 to 61.0,True
+MI350X,pika_enc256,R2.0,0.589,0.329,44.0 to 44.4,True

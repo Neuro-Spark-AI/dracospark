@@ -1,0 +1,24 @@
+{
+  "gfx942": {
+    "pilot_full": "original",
+    "pilot_large": "round1.1",
+    "pilot_medium": "original",
+    "pilot_short": "round1.0",
+    "pilot_frame": "round1.1",
+    "pika_mid": "guard",
+    "pika_medium": "guard",
+    "pika_enc128": "guard",
+    "pika_enc256": "guard"
+  },
+  "gfx950": {
+    "pilot_full": "original",
+    "pilot_large": "round1.1",
+    "pilot_medium": "original",
+    "pilot_short": "direct",
+    "pilot_frame": "round2.1",
+    "pika_mid": "guard",
+    "pika_medium": "round2.0",
+    "pika_enc128": "guard",
+    "pika_enc256": "round2.0"
+  }
+}

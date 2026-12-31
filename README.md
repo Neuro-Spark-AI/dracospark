@@ -20,6 +20,13 @@ The `inference-opt` Skill plugin is available from this marketplace alongside
 Pallas flow below is independent of it, and its kernel-specific `AGENT.md`
 learnings are not universal constraints on other models or hardware.
 
+## Convolution operators and benchmarks
+
+[NeuroSpark Convolution](convolution/README.md) provides standalone convolution
+operators for AMD and NVIDIA GPUs and Google TPUs. Start with the direct
+PyTorch example or explore the [benchmark results](convolution/docs/benchmarks.md)
+to see which kernel improvements carried through to full inference requests.
+
 ## How It Works
 
 Dracospark operates as an interactive Claude Code skill loop:

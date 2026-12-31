@@ -1,0 +1,236 @@
+[
+  {
+    "model": "MiniMax H3",
+    "device": "4× MI350X",
+    "case": "4 s video, original kernel",
+    "baseline_ms": 59642.56097190082,
+    "candidate_ms": 59680.89490942657,
+    "gain_pct": -0.15908054104154523,
+    "interval_pct": [
+      -0.519598349899475,
+      0.8413668753342707
+    ],
+    "interval": "92.97% order statistic",
+    "pairs": 8,
+    "quality": "4/8 passed video gate",
+    "paired_seconds": [
+      [
+        81191,
+        59.64635938312858,
+        59.73001458402723
+      ],
+      [
+        81192,
+        59.63876256067306,
+        59.94864458683878
+      ],
+      [
+        81193,
+        59.326169019564986,
+        59.723876875825226
+      ],
+      [
+        81194,
+        59.43008807208389,
+        59.738418760709465
+      ],
+      [
+        81195,
+        60.137197161093354,
+        59.631222704425454
+      ],
+      [
+        81196,
+        59.52662895619869,
+        59.63253224641085
+      ],
+      [
+        81197,
+        60.23316441010684,
+        59.52961154282093
+      ],
+      [
+        81198,
+        59.83236351981759,
+        59.637912943027914
+      ]
+    ],
+    "evidence": "AMD request study, cohort summary in this file"
+  },
+  {
+    "model": "Pika",
+    "device": "v6e-16",
+    "case": "768p keyframe, 5 s video",
+    "baseline_ms": 10245.5,
+    "candidate_ms": 9933.0,
+    "gain_pct": 3.059620261215923,
+    "interval_pct": [
+      3.000779423226807,
+      3.5549897169718903
+    ],
+    "interval": "95% paired bootstrap",
+    "pairs": 8,
+    "quality": "one visually accepted fixture",
+    "evidence": "TPU request study, cohort summary in this file"
+  },
+  {
+    "model": "GLM-5.4",
+    "device": "8× MI350X",
+    "case": "336 px, custom",
+    "baseline_ms": 1359.6737748011947,
+    "candidate_ms": 1362.1703428216279,
+    "gain_pct": -0.086,
+    "interval_pct": [
+      -0.229,
+      0.477
+    ],
+    "interval": "95% paired bootstrap",
+    "pairs": 12,
+    "quality": "9/12 exact outputs",
+    "evidence": "AMD request study, cohort summary in this file"
+  },
+  {
+    "model": "GLM-5.4",
+    "device": "8× MI350X",
+    "case": "336 px, hybrid",
+    "baseline_ms": 1400.1691951416433,
+    "candidate_ms": 1393.4574164450169,
+    "gain_pct": -0.201,
+    "interval_pct": [
+      -0.322,
+      0.168
+    ],
+    "interval": "95% paired bootstrap",
+    "pairs": 12,
+    "quality": "9/12 exact outputs",
+    "evidence": "AMD request study, cohort summary in this file"
+  },
+  {
+    "model": "GLM-5.4",
+    "device": "8× MI350X",
+    "case": "336 px, prepared",
+    "baseline_ms": 1354.481446556747,
+    "candidate_ms": 1355.6370534934103,
+    "gain_pct": -0.043,
+    "interval_pct": [
+      -0.336,
+      0.215
+    ],
+    "interval": "95% paired bootstrap",
+    "pairs": 12,
+    "quality": "7/12 exact outputs",
+    "evidence": "AMD request study, cohort summary in this file"
+  },
+  {
+    "model": "GLM-5.4",
+    "device": "8× MI350X",
+    "case": "672 px, custom",
+    "baseline_ms": 2151.18071436882,
+    "candidate_ms": 2155.045084655285,
+    "gain_pct": -0.018,
+    "interval_pct": [
+      -0.29,
+      0.19
+    ],
+    "interval": "95% paired bootstrap",
+    "pairs": 12,
+    "quality": "10/12 exact outputs",
+    "evidence": "AMD request study, cohort summary in this file"
+  },
+  {
+    "model": "GLM-5.4",
+    "device": "8× MI350X",
+    "case": "672 px, hybrid",
+    "baseline_ms": 2271.0533286444843,
+    "candidate_ms": 2272.046365775168,
+    "gain_pct": -0.27,
+    "interval_pct": [
+      -0.367,
+      0.272
+    ],
+    "interval": "95% paired bootstrap",
+    "pairs": 12,
+    "quality": "10/12 exact outputs",
+    "evidence": "AMD request study, cohort summary in this file"
+  },
+  {
+    "model": "GLM-5.4",
+    "device": "8× MI350X",
+    "case": "672 px, prepared",
+    "baseline_ms": 2225.002315826714,
+    "candidate_ms": 2223.0716929771006,
+    "gain_pct": -0.124,
+    "interval_pct": [
+      -0.336,
+      0.139
+    ],
+    "interval": "95% paired bootstrap",
+    "pairs": 12,
+    "quality": "12/12 exact outputs",
+    "evidence": "AMD request study, cohort summary in this file"
+  },
+  {
+    "model": "Kimi K3.1 Pro",
+    "device": "8× MI350X",
+    "case": "128 in / 1 out",
+    "baseline_ms": 229.192483,
+    "candidate_ms": 225.7227525,
+    "gain_pct": 1.490422643161804,
+    "interval_pct": [
+      0.704977641840393,
+      1.8183320190923502
+    ],
+    "interval": "95% paired bootstrap",
+    "pairs": 20,
+    "quality": "20/20 exact outputs",
+    "evidence": "AMD request study, cohort summary in this file"
+  },
+  {
+    "model": "Kimi K3.1 Pro",
+    "device": "8× MI350X",
+    "case": "1,024 in / 1 out",
+    "baseline_ms": 220.8277775,
+    "candidate_ms": 219.5738915,
+    "gain_pct": 1.5398266832916563,
+    "interval_pct": [
+      1.0143083044713674,
+      2.272954844455249
+    ],
+    "interval": "95% paired bootstrap",
+    "pairs": 20,
+    "quality": "20/20 exact outputs",
+    "evidence": "AMD request study, cohort summary in this file"
+  },
+  {
+    "model": "Kimi K3.1 Pro",
+    "device": "8× MI350X",
+    "case": "128 in / 16 out",
+    "baseline_ms": 697.354129,
+    "candidate_ms": 692.3832845,
+    "gain_pct": 0.8321437866271209,
+    "interval_pct": [
+      0.48664261150336285,
+      0.9486804605127463
+    ],
+    "interval": "95% paired bootstrap",
+    "pairs": 20,
+    "quality": "18/20 exact outputs",
+    "evidence": "AMD request study, cohort summary in this file"
+  },
+  {
+    "model": "Kimi K3.1 Pro",
+    "device": "8× MI350X",
+    "case": "1,024 in / 16 out",
+    "baseline_ms": 692.8179925,
+    "candidate_ms": 690.1786425,
+    "gain_pct": 0.6478132324273189,
+    "interval_pct": [
+      0.07514279789599398,
+      0.8836298624221139
+    ],
+    "interval": "95% paired bootstrap",
+    "pairs": 20,
+    "quality": "16/20 exact outputs",
+    "evidence": "AMD request study, cohort summary in this file"
+  }
+]
