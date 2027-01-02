@@ -71,7 +71,12 @@ def run(args):
                     f"acceptance failed on {args.model}, M={m}, rank={rank}: {metrics}"
                 )
             h.copy(buf, data[1])
+            # Recreate a long-lived workspace just below a signed barrier wrap.
+            # The reset must be inside the captured graph as well as eager calls.
+            op.op.pool["state"][2:12].fill_(2147483016)
             graph.replay()
+            if op.op.pool["state"][2:12].abs().max().item() >= 1000000:
+                raise RuntimeError("local grid state survived graph replay")
             ok = all(torch.equal(a, b) for a, b in zip(out, expected[1]))
             if not all(gather(ok, group)):
                 raise RuntimeError("postcheck failed")

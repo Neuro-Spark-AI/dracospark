@@ -138,6 +138,9 @@ class Mega:
         a.ids = ids.data_ptr()
         a.score = score.data_ptr()
         cur = t.cuda.current_stream()
+        # The previous call joined both streams. Reset local grid barriers
+        # before the next fork. Leave peer epochs and acknowledgements intact.
+        self.pool["state"][2:12].zero_()
         self.other.wait_stream(cur)
         if 8 < a.M < 2048:
             self.comm.wait_stream(cur)

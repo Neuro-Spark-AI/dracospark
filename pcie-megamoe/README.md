@@ -21,7 +21,7 @@ The synthetic smoke test uses local random weights, independent FP32 math, two i
 
 ## Calling the layer
 
-The test in [smoke.py](smoke.py) shows the complete distributed lifecycle. Use a Gloo group containing every rank in world order for exchanging CUDA IPC handles. Construct the layer outside graph capture. Use one stream per instance, warm it up, and call `close()` collectively after releasing captured graphs. The routed output is workspace-backed. Clone it before the next call if you need to keep it.
+The test in [smoke.py](smoke.py) shows the complete distributed lifecycle. Use a Gloo group containing every rank in world order for exchanging CUDA IPC handles. Construct the layer outside graph capture. Use one stream per instance, warm it up, and call `close()` collectively after releasing captured graphs. Local grid barrier counters are cleared on the launch stream before each call, including during graph replay. Peer epochs persist across calls. Recreate the workspace and captured graphs collectively before reaching one billion cumulative wave epochs per instance (one per call for small and mid sizes, one per wave for large sizes). The routed output is workspace-backed. Clone it before the next call if you need to keep it.
 
 | Plan | Ranks | H | I | Experts | K | Shared |
 |---|---:|---:|---:|---:|---:|---|
